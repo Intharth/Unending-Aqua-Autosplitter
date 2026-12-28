@@ -15,15 +15,15 @@ A LiveSplit autosplitter and load remover for the full release of Unending Aqua.
 
 ## Level Splits
 
-Beach - Auto Start
-Hotel
-Hotel 2
-Mall
-Neon Water Park
-Playground
-Arcade
-Maze
-Hospital – Final split/Auto end 
+Beach - Auto Start<br>
+Hotel<br>
+Hotel 2<br>
+Mall<br>
+Neon Water Park<br>
+Playground<br>
+Arcade<br>
+Maze<br>
+Hospital - Final split/Auto end
 
 Intermediate splits trigger when leaving their respective levels.
 
