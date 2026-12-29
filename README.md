@@ -1,19 +1,24 @@
 # Unending Aqua Autosplitter
 
-A LiveSplit autosplitter and load remover for the full release of Unending Aqua.
+A LiveSplit autosplitter and load remover for both the full release and demo of Unending Aqua.
 
-**Current version:** v0.3.1
+**Current version:** v0.4
 
 ## Features
 
+- Automatic detection of the full game and demo.
+- Separate configurable splits for both versions.
 - Automatic timer start when the initial loading screen finishes.
 - Automatic level splitting.
 - Automatic load removal.
 - Automatic timer finish upon entering the final loading screen before the ending cutscene.
 - Individually configurable intermediate level splits, enabled by default.
 - Checkpoint reload detection without duplicate splits.
+- For Demo: Automatic timer finish upon end of Demo text appearing
 
 ## Level Splits
+
+Intermediate splits trigger when leaving their respective levels.
 
 Beach - Auto Start<br>
 Hotel<br>
@@ -25,7 +30,11 @@ Arcade<br>
 Maze<br>
 Hospital - Final split/Auto end
 
-Intermediate splits trigger when leaving their respective levels.
+## Demo Splits
+
+Beach - Auto Start<br>
+Hotel<br>
+Hotel 2 - Final split/Auto end
 
 ## Installation
 
@@ -41,15 +50,15 @@ Until official LiveSplit integration is available, the autosplitter can be insta
 
 ## Compatibility
 
-- Unending Aqua – full PC release.
+- Unending Aqua – full PC release & original Demo release.
 - Windows version of LiveSplit.
-- The demo is currently unsupported.
 
 The autosplitter reads the game's locally generated log file. It does not modify game files, save data or transmit information externally.
 
 ## Bug Reports
 
-Please report any issues through the Issues tab of this repository, including a description of the unexpected behaviour and the circumstances under which it occurred.
+Please report any issues through the Issues tab of this repository, including a description of the unexpected behaviour and the circumstances under which it occurred. 
+Alternatively, you can reach me via the speedruns discord community linked on the SRC page.
 
 ## Speedrunning Community
 
